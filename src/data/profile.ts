@@ -3,16 +3,16 @@ import type { ProfileConfig } from '../types/portfolio'
 export const profileData: ProfileConfig = {
   name: 'Miguel Cortez',
   role: {
-    es: 'Ingeniero en Informática | Full-Stack Developer',
-    en: 'Computer Engineer | Full-Stack Developer',
+    es: 'Full-Stack Developer — Laravel / React',
+    en: 'Full-Stack Developer — Laravel / React',
   },
   tagline: {
-    es: 'Desarrollo y mantenimiento de aplicaciones web empresariales con Laravel, PHP, React, JavaScript y SQL, orientado a funcionalidades de negocio, APIs REST y estabilidad en producción.',
-    en: 'Development and maintenance of enterprise web applications with Laravel, PHP, React, JavaScript, and SQL, focused on business workflows, REST APIs, and production stability.',
+    es: 'Desarrollador de aplicaciones web empresariales con experiencia práctica en Laravel, PHP, React, JavaScript, SQL y APIs REST, orientado a la estabilidad y mantenimiento en producción.',
+    en: 'Enterprise web application developer with hands-on experience in Laravel, PHP, React, JavaScript, SQL, and REST APIs, focused on production stability and maintenance.',
   },
   aboutSummary: {
-    es: 'Ingeniero en Informática y desarrollador de software con experiencia en el desarrollo y mantenimiento de aplicaciones web empresariales utilizando Laravel, PHP, React, JavaScript y SQL. Experiencia en implementación de funcionalidades de negocio, integración mediante API REST, optimización del rendimiento, procesamiento asíncrono y resolución de incidencias en producción. Complementa su perfil con conocimientos de infraestructura TI, soporte técnico, documentación y mentoría técnica.',
-    en: 'Computer Engineer and software developer experienced in building and maintaining enterprise web applications using Laravel, PHP, React, JavaScript, and SQL. Skilled in implementing business features, REST API integration, performance optimization, asynchronous processing, and resolving production incidents. Complements this background with IT infrastructure knowledge, technical support, documentation, and technical mentoring.',
+    es: 'Ingeniero en Informática especializado en el desarrollo y mantenimiento evolutivo de aplicaciones web empresariales. Mi trabajo diario abarca la implementación de módulos de negocio, integración frontend/backend mediante APIs REST, optimización de consultas SQL y diagnóstico de incidencias en producción. De forma complementaria, aporto experiencia en soporte técnico, infraestructura TI, análisis funcional, documentación y mentoría.',
+    en: 'Computer Engineer specialized in building and maintaining enterprise web applications. My day-to-day work covers implementing business modules, frontend/backend integration through REST APIs, SQL query optimization, and production incident troubleshooting. Additionally, I bring complementary experience in technical support, IT infrastructure, functional analysis, documentation, and mentoring.',
   },
   email: 'miguelangelantonioc@gmail.com',
   githubUrl: undefined,

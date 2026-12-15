@@ -16,14 +16,14 @@ export interface ProfileConfig {
 }
 
 export type TechCategoryId =
-  | 'development'
-  | 'databases'
-  | 'practices'
+  | 'core'
+  | 'complementary'
+  | 'databasesTools'
   | 'infrastructure'
-  | 'other'
 
 export interface TechnologyCategory {
   id: TechCategoryId
+  featured?: boolean
   items: Array<string | LocalizedText>
 }
 
@@ -34,10 +34,12 @@ export interface ProjectScreenshot {
 
 export interface Project {
   id: string
+  badge?: LocalizedText
   title: LocalizedText
   summary: LocalizedText
   problem: LocalizedText
   solution: LocalizedText
+  highlights?: LocalizedList
   technologies: string[]
   screenshots?: ProjectScreenshot[]
   demoUrl?: string

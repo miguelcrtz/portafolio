@@ -47,11 +47,10 @@ export interface TranslationSchema {
       title: string
       subtitle: string
       categories: {
-        development: string
-        databases: string
-        practices: string
+        core: string
+        complementary: string
+        databasesTools: string
         infrastructure: string
-        other: string
       }
     }
     projects: {
@@ -59,10 +58,10 @@ export interface TranslationSchema {
       subtitle: string
       problemLabel: string
       solutionLabel: string
+      highlightsLabel: string
       technologiesLabel: string
       demoLink: string
       repoLink: string
-      noScreenshot: string
     }
     caseStudies: {
       title: string
@@ -106,9 +105,9 @@ export interface TranslationSchema {
 
 export const es: TranslationSchema = {
   meta: {
-    title: 'Miguel Cortez — Ingeniero en Informática | Full-Stack Developer',
+    title: 'Miguel Cortez | Full-Stack Developer — Laravel / React',
     description:
-      'Portafolio profesional de Miguel Cortez, Ingeniero en Informática y Desarrollador Full-Stack con experiencia en Laravel, PHP, React, JavaScript y SQL.',
+      'Portafolio profesional de Miguel Cortez, Full-Stack Developer especializado en Laravel, PHP, React, JavaScript, SQL y APIs REST para aplicaciones web empresariales.',
   },
   a11y: {
     skipToContent: 'Saltar al contenido principal',
@@ -127,17 +126,17 @@ export const es: TranslationSchema = {
     contact: 'Contacto',
   },
   hero: {
-    greeting: 'Disponible para oportunidades profesionales remotas e internacionales',
+    greeting: 'Disponible para oportunidades profesionales remotas e internacionales.',
     viewProjects: 'Ver proyectos',
     downloadCv: 'Descargar CV',
     contactMe: 'Contactar',
-    photoAlt: 'Fotografía profesional de Miguel Cortez, Ingeniero en Informática y Desarrollador Full-Stack',
+    photoAlt: 'Fotografía profesional de Miguel Cortez, Full-Stack Developer Laravel y React',
     visual: {
       title: 'Enfoque de Ingeniería',
       frontendLabel: 'Frontend',
-      frontendDetail: 'React · TypeScript · JavaScript · Tailwind CSS',
+      frontendDetail: 'React · JavaScript · TypeScript · Tailwind CSS',
       backendLabel: 'Backend',
-      backendDetail: 'PHP · Laravel · APIs REST',
+      backendDetail: 'Laravel · PHP · APIs REST',
       databaseLabel: 'Bases de datos',
       databaseDetail: 'SQL · MySQL · MariaDB · PostgreSQL',
       opsLabel: 'Producción y TI',
@@ -147,38 +146,40 @@ export const es: TranslationSchema = {
   sections: {
     about: {
       title: 'Sobre mí',
-      subtitle: 'Perfil orientado al desarrollo de aplicaciones empresariales, infraestructura TI y mentoría técnica.',
+      subtitle:
+        'Experiencia práctica en desarrollo Full-Stack de aplicaciones empresariales, respaldada por análisis funcional y soporte TI.',
       languagesTitle: 'Idiomas',
     },
     technologies: {
       title: 'Tecnologías y competencias',
-      subtitle: 'Herramientas, lenguajes y prácticas utilizadas en desarrollo, bases de datos e infraestructura.',
+      subtitle: 'Stack principal en Laravel y React, junto con herramientas y entornos complementarios.',
       categories: {
-        development: 'Desarrollo',
-        databases: 'Bases de datos',
-        practices: 'Herramientas y prácticas',
-        infrastructure: 'Infraestructura',
-        other: 'Otras herramientas',
+        core: 'Desarrollo principal',
+        complementary: 'Desarrollo complementario',
+        databasesTools: 'Bases de datos y herramientas',
+        infrastructure: 'Infraestructura y entorno empresarial',
       },
     },
     projects: {
-      title: 'Proyectos',
-      subtitle: 'Aplicaciones y módulos desarrollados para resolver necesidades operativas y administrativas.',
-      problemLabel: 'Problema que resuelve',
-      solutionLabel: 'Solución implementada',
+      title: 'Proyectos principales',
+      subtitle:
+        'Experiencia profesional real en aplicaciones empresariales y proyecto personal orientado a demostrar capacidades Full-Stack.',
+      problemLabel: 'Contexto y necesidad',
+      solutionLabel: 'Enfoque e implementación',
+      highlightsLabel: 'Contribuciones y funcionalidades clave',
       technologiesLabel: 'Tecnologías',
       demoLink: 'Ver demostración',
       repoLink: 'Código en GitHub',
-      noScreenshot: 'Captura pendiente de añadir',
     },
     caseStudies: {
-      title: 'Mentoría y evaluación técnica',
-      subtitle: 'Acompañamiento técnico y análisis funcional en entornos de infraestructura y producción.',
-      mentoringBadge: 'Mentoría técnica',
-      evaluationBadge: 'Evaluación funcional',
+      title: 'Experiencia complementaria',
+      subtitle:
+        'Revisión funcional exploratoria, mentoría técnica e infraestructura como respaldo adicional al perfil de desarrollo.',
+      mentoringBadge: 'Mentoría e infraestructura',
+      evaluationBadge: 'Revisión funcional',
       contextLabel: 'Contexto',
       menteeLabel: 'Actividades realizadas por la pasante',
-      mentorLabel: 'Responsabilidades de orientación y acompañamiento',
+      mentorLabel: 'Responsabilidades de mentoría y orientación',
       scopeLabel: 'Alcance de la revisión',
       methodologyLabel: 'Metodología',
       disclaimerLabel: 'Aclaración de alcance',

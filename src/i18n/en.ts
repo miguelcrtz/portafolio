@@ -2,9 +2,9 @@ import type { TranslationSchema } from './es'
 
 export const en: TranslationSchema = {
   meta: {
-    title: 'Miguel Cortez — Computer Engineer | Full-Stack Developer',
+    title: 'Miguel Cortez | Full-Stack Developer — Laravel / React',
     description:
-      'Professional portfolio of Miguel Cortez, Computer Engineer and Full-Stack Developer experienced in Laravel, PHP, React, JavaScript, and SQL.',
+      'Professional portfolio of Miguel Cortez, Full-Stack Developer experienced in Laravel, PHP, React, JavaScript, SQL, and REST APIs for enterprise web applications.',
   },
   a11y: {
     skipToContent: 'Skip to main content',
@@ -23,17 +23,17 @@ export const en: TranslationSchema = {
     contact: 'Contact',
   },
   hero: {
-    greeting: 'Open to remote and international professional opportunities',
+    greeting: 'Open to remote and international opportunities.',
     viewProjects: 'View projects',
     downloadCv: 'Download CV',
     contactMe: 'Contact',
-    photoAlt: 'Professional portrait of Miguel Cortez, Computer Engineer and Full-Stack Developer',
+    photoAlt: 'Professional portrait of Miguel Cortez, Full-Stack Developer specializing in Laravel and React',
     visual: {
       title: 'Engineering Focus',
       frontendLabel: 'Frontend',
-      frontendDetail: 'React · TypeScript · JavaScript · Tailwind CSS',
+      frontendDetail: 'React · JavaScript · TypeScript · Tailwind CSS',
       backendLabel: 'Backend',
-      backendDetail: 'PHP · Laravel · REST APIs',
+      backendDetail: 'Laravel · PHP · REST APIs',
       databaseLabel: 'Databases',
       databaseDetail: 'SQL · MySQL · MariaDB · PostgreSQL',
       opsLabel: 'Production & IT',
@@ -43,38 +43,40 @@ export const en: TranslationSchema = {
   sections: {
     about: {
       title: 'About me',
-      subtitle: 'Focused on enterprise web application development, IT infrastructure, and technical mentoring.',
+      subtitle:
+        'Hands-on experience in Full-Stack enterprise application development, backed by functional analysis and IT support.',
       languagesTitle: 'Languages',
     },
     technologies: {
       title: 'Technologies & skills',
-      subtitle: 'Tools, languages, and practices used across development, databases, and infrastructure.',
+      subtitle: 'Core stack in Laravel and React, alongside complementary tools and environments.',
       categories: {
-        development: 'Development',
-        databases: 'Databases',
-        practices: 'Tools & practices',
-        infrastructure: 'Infrastructure',
-        other: 'Other tools',
+        core: 'Core development',
+        complementary: 'Complementary development',
+        databasesTools: 'Databases & tools',
+        infrastructure: 'Infrastructure & enterprise environment',
       },
     },
     projects: {
-      title: 'Projects',
-      subtitle: 'Web applications and modules built to support operational and administrative workflows.',
-      problemLabel: 'Problem solved',
-      solutionLabel: 'Implemented solution',
+      title: 'Featured projects',
+      subtitle:
+        'Real-world enterprise application experience and a personal project demonstrating Full-Stack capabilities.',
+      problemLabel: 'Context & need',
+      solutionLabel: 'Approach & implementation',
+      highlightsLabel: 'Key contributions & features',
       technologiesLabel: 'Technologies',
       demoLink: 'Live demo',
       repoLink: 'GitHub repository',
-      noScreenshot: 'Screenshot pending',
     },
     caseStudies: {
-      title: 'Mentoring & technical evaluation',
-      subtitle: 'Technical guidance and functional analysis in infrastructure and production environments.',
-      mentoringBadge: 'Technical mentoring',
-      evaluationBadge: 'Functional evaluation',
+      title: 'Complementary experience',
+      subtitle:
+        'Exploratory functional review, technical mentoring, and infrastructure supporting the core development profile.',
+      mentoringBadge: 'Mentoring & infrastructure',
+      evaluationBadge: 'Functional review',
       contextLabel: 'Context',
       menteeLabel: 'Activities carried out by the intern',
-      mentorLabel: 'Tutor guidance and mentoring responsibilities',
+      mentorLabel: 'Mentoring and guidance responsibilities',
       scopeLabel: 'Review scope',
       methodologyLabel: 'Methodology',
       disclaimerLabel: 'Scope disclaimer',
