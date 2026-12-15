@@ -125,7 +125,6 @@ export const es: TranslationSchema = {
     contact: 'Contacto',
   },
   hero: {
-    greeting: 'Disponible para oportunidades profesionales remotas e internacionales.',
     viewProjects: 'Ver proyectos',
     downloadCv: 'Descargar CV',
     contactMe: 'Contactar',

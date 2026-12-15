@@ -23,7 +23,6 @@ export const en: TranslationSchema = {
     contact: 'Contact',
   },
   hero: {
-    greeting: 'Open to remote and international opportunities.',
     viewProjects: 'View projects',
     downloadCv: 'Download CV',
     contactMe: 'Contact',
