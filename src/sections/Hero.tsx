@@ -3,12 +3,11 @@ import {
   Database,
   Download,
   GitBranch,
-  Globe,
   Layout,
   Mail,
   Server,
 } from 'lucide-react'
-import { Badge, Button, Container, Section } from '../components/ui'
+import { Button, Container, Section } from '../components/ui'
 import { profileData } from '../data/profile'
 import { useLanguage } from '../hooks/useLanguage'
 
@@ -49,11 +48,6 @@ export function Hero() {
       <Container>
         <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="space-y-6 lg:col-span-7">
-            <Badge variant="accent">
-              <Globe className="h-3.5 w-3.5 text-brand-accent" aria-hidden="true" />
-              <span>{t.hero.greeting}</span>
-            </Badge>
-
             <div className="space-y-3">
               <p className="text-sm font-semibold uppercase tracking-wider text-brand-accent">
                 {profileData.name}

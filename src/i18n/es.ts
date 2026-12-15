@@ -20,7 +20,6 @@ export interface TranslationSchema {
     contact: string
   }
   hero: {
-    greeting: string
     viewProjects: string
     downloadCv: string
     contactMe: string
