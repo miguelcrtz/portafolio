@@ -1,0 +1,108 @@
+import type { TranslationSchema } from './es'
+
+export const en: TranslationSchema = {
+  meta: {
+    title: 'Miguel Cortez — Computer Engineer | Full-Stack Developer',
+    description:
+      'Professional portfolio of Miguel Cortez, Computer Engineer and Full-Stack Developer experienced in Laravel, PHP, React, JavaScript, and SQL.',
+  },
+  a11y: {
+    skipToContent: 'Skip to main content',
+    languageSelector: 'Switch language',
+    openMenu: 'Open navigation menu',
+    closeMenu: 'Close navigation menu',
+    navPrimary: 'Primary navigation',
+    navMobile: 'Mobile navigation',
+  },
+  nav: {
+    home: 'Home',
+    about: 'About',
+    technologies: 'Technologies',
+    projects: 'Projects',
+    experience: 'Experience',
+    contact: 'Contact',
+  },
+  hero: {
+    greeting: 'Open to remote and international professional opportunities',
+    viewProjects: 'View projects',
+    downloadCv: 'Download CV',
+    contactMe: 'Contact',
+    photoAlt: 'Professional portrait of Miguel Cortez, Computer Engineer and Full-Stack Developer',
+    visual: {
+      title: 'Engineering Focus',
+      frontendLabel: 'Frontend',
+      frontendDetail: 'React · TypeScript · JavaScript · Tailwind CSS',
+      backendLabel: 'Backend',
+      backendDetail: 'PHP · Laravel · REST APIs',
+      databaseLabel: 'Databases',
+      databaseDetail: 'SQL · MySQL · MariaDB · PostgreSQL',
+      opsLabel: 'Production & IT',
+      opsDetail: 'Git · Caching · Async processing · Deployments',
+    },
+  },
+  sections: {
+    about: {
+      title: 'About me',
+      subtitle: 'Focused on enterprise web application development, IT infrastructure, and technical mentoring.',
+      languagesTitle: 'Languages',
+    },
+    technologies: {
+      title: 'Technologies & skills',
+      subtitle: 'Tools, languages, and practices used across development, databases, and infrastructure.',
+      categories: {
+        development: 'Development',
+        databases: 'Databases',
+        practices: 'Tools & practices',
+        infrastructure: 'Infrastructure',
+        other: 'Other tools',
+      },
+    },
+    projects: {
+      title: 'Projects',
+      subtitle: 'Web applications and modules built to support operational and administrative workflows.',
+      problemLabel: 'Problem solved',
+      solutionLabel: 'Implemented solution',
+      technologiesLabel: 'Technologies',
+      demoLink: 'Live demo',
+      repoLink: 'GitHub repository',
+      noScreenshot: 'Screenshot pending',
+    },
+    caseStudies: {
+      title: 'Mentoring & technical evaluation',
+      subtitle: 'Technical guidance and functional analysis in infrastructure and production environments.',
+      mentoringBadge: 'Technical mentoring',
+      evaluationBadge: 'Functional evaluation',
+      contextLabel: 'Context',
+      menteeLabel: 'Activities carried out by the intern',
+      mentorLabel: 'Tutor guidance and mentoring responsibilities',
+      scopeLabel: 'Review scope',
+      methodologyLabel: 'Methodology',
+      disclaimerLabel: 'Scope disclaimer',
+      noteLabel: 'Note',
+    },
+    experience: {
+      title: 'Professional experience',
+      subtitle: 'Background in software development, technical support, and operational systems.',
+    },
+    education: {
+      title: 'Education & certifications',
+      subtitle: 'Academic degrees, completed certifications, and ongoing complementary training.',
+      academicTitle: 'Academic background',
+      certificationsTitle: 'Certifications & ongoing training',
+      completedLabel: 'Completed',
+      inProgressLabel: 'In progress',
+    },
+    contact: {
+      title: 'Contact',
+      subtitle: 'Direct professional channels for job opportunities and technical inquiries.',
+      emailLabel: 'Email',
+      githubLabel: 'GitHub',
+      linkedinLabel: 'LinkedIn',
+      cvLabel: 'Curriculum Vitae',
+      pendingMessage: 'Direct contact channels will appear here once configured in the profile data file.',
+    },
+  },
+  footer: {
+    rights: 'All rights reserved.',
+  },
+}
